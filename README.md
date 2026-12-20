@@ -70,14 +70,14 @@ I enjoy creating things in Minecraft. You may know me through some of my project
 			<th>考研政治笔记</th>
 		</tr>
 		<tr>
-			<td aligh="center">
+			<td align="center">
 				<a href="https://github.com/XColorful/CS408-Obsidian-Note">
 					<img src="./pic/cs408_obsidian_note.png" alt="考研408笔记">
 				</a>
 				<br>
 				<p>计算机科学408的Obsidian笔记，衍生自ddy-ddy/cs-408</p>
 			</td>
-			<td aligh="center">
+			<td align="center">
 				<a href="https://github.com/XColorful/Politics-Obsidian-Note">
 					<img src="./pic/politics_obsidian_note.png" alt="考研政治笔记">
 				</a>
