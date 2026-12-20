@@ -73,6 +73,8 @@ I enjoy creating things in Minecraft. You may know me through some of my project
 			<td align="center">
 				<a href="https://github.com/XColorful/CS408-Obsidian-Note">
 					<img src="./pic/cs408_obsidian_note.png" alt="考研408笔记">
+					<br>
+					<img src="https://img.shields.io/badge/License-CC--BY--SA--4.0-green" alt="License: CC-BY-SA-4.0">
 				</a>
 				<br>
 				<p>计算机科学408的Obsidian笔记，衍生自ddy-ddy/cs-408</p>
@@ -80,6 +82,8 @@ I enjoy creating things in Minecraft. You may know me through some of my project
 			<td align="center">
 				<a href="https://github.com/XColorful/Politics-Obsidian-Note">
 					<img src="./pic/politics_obsidian_note.png" alt="考研政治笔记">
+					<br>
+					<img src="https://img.shields.io/badge/License-CC--BY--SA--4.0-green" alt="License: CC-BY-SA-4.0">
 				</a>
 				<br>
 				<p>自制考研政治核心考案Obsidian笔记</p>
